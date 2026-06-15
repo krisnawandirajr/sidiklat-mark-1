@@ -17,7 +17,11 @@ class RencanaDiklatController extends Controller
         $rencana = RencanaDiklat::with(['user','jenisDiklat'])
             ->orderBy('created_at','desc')
             ->paginate(15);
-        return view('admin.rencana.index', compact('rencana'));
+        $jenis   = JenisDiklat::orderBy('nama')->get();
+        $pegawai = User::where('role','pegawai')->where('aktif',1)->orderBy('nama')->get();
+        $sumber  = self::SUMBER;
+
+        return view('admin.rencana.index', compact('rencana','jenis','pegawai','sumber'));
     }
 
     public function create()

@@ -149,14 +149,11 @@
     </div>
 
     <div class="nav-section">
-        <div class="nav-label">Laporan</div>
-        <a href="/admin/laporan/excel" class="nav-item">
-            <i class="ti ti-file-spreadsheet"></i> Export Excel
-        </a>
-        <a href="/admin/laporan/pdf" class="nav-item">
-            <i class="ti ti-file-type-pdf"></i> Export PDF
-        </a>
-    </div>
+    <div class="nav-label">Laporan</div>
+    <a href="/admin/laporan" class="nav-item {{ str_contains($route,'laporan') ? 'active' : '' }}">
+        <i class="ti ti-file-analytics"></i> Export Laporan
+    </a>
+</div>
 
     <div class="nav-section">
         <div class="nav-label">Sistem</div>

@@ -45,10 +45,18 @@
                     @error('jabatan')<div class="form-error">{{ $message }}</div>@enderror
                 </div>
                 <div>
+                    <label class="form-label">Pangkat / Golongan</label>
+                    <input type="text" name="pangkat_golongan" class="form-input"
+                        value="{{ old('pangkat_golongan') }}"
+                        placeholder="contoh: Penata Muda / III-a">
+                    <div style="font-size:10px;color:#8a7060;margin-top:3px">contoh: Pembina / IV-a</div>
+                </div>
+                
+                <div>
                     <label class="form-label">Bidang <span style="color:red">*</span></label>
                     <select name="bidang" class="form-input {{ $errors->has('bidang')?'error':'' }}">
                         <option value="">-- Pilih Bidang --</option>
-                        @foreach(['Sekretariat','Bidang Teknis','Bidang Manajerial','Bidang Fungsional','Bidang P3A','Bidang Investigasi'] as $b)
+                        @foreach(['Sekretariat','Sub Bagian Umum','Inspektur Pembantu I','Inspektur Pembantu II','Inspektur Pembantu III','Inspektur Pembantu Khusus'] as $b)
                         <option value="{{ $b }}" {{ old('bidang')==$b?'selected':'' }}>{{ $b }}</option>
                         @endforeach
                     </select>

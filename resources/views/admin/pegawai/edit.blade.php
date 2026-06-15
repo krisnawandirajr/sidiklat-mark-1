@@ -45,6 +45,12 @@
                         value="{{ old('jabatan', $user->jabatan) }}">
                     @error('jabatan')<div class="form-error">{{ $message }}</div>@enderror
                 </div>
+                    <div>
+                        <label class="form-label">Pangkat / Golongan</label>
+                        <input type="text" name="pangkat_golongan" class="form-input"
+                            value="{{ old('pangkat_golongan', $user->pangkat_golongan) }}"
+                            placeholder="contoh: Penata Muda / III-a">
+                    </div>
                 <div>
                     <label class="form-label">Bidang <span style="color:red">*</span></label>
                     <select name="bidang" class="form-input {{ $errors->has('bidang')?'error':'' }}">

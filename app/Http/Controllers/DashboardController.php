@@ -9,8 +9,8 @@ class DashboardController extends Controller
         return view('admin.dashboard');
     }
 
-    public function pegawai()
+        public function pegawai()
     {
-        return view('pegawai.dashboard');
+        return redirect('/pegawai/dashboard');
     }
 }
